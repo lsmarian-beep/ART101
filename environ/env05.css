@@ -1,0 +1,78 @@
+body {
+    background-image: url("grafiti bg.jpg")
+}
+body {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+img {
+    width: 200px;
+}
+
+p {
+    background-color: rgb(111, 199, 191);
+    font-family: courier new;
+    color: rgb(8, 7, 9);
+    padding: 20px;
+    font-weight: bold;
+    border: 2px solid #333333;
+
+}
+
+.images-1 {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 2px;
+    background-color: #16767f;
+    border: 2px solid #333333;
+}
+
+.images-1 > img,
+.images-1 > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.images-1 img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+#can,
+#bucket,
+#gas-mask,
+#STACK {
+    width: 60%;
+}
+
+    
+
+.main-zone {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+#output {
+    flex: 0 0 0;
+    box-sizing: border-box;
+    min-height: 400px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+#bad-button {
+    padding: 0;
+    border: none;
+    background: transparent;
+}
+
+#bad-button img {
+    display: block;
+}

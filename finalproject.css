@@ -1,0 +1,50 @@
+#resource-page {
+  background-color: #6ac46d; /* Button background color (green) */
+  color: white;              /* Text color */
+  border: none;              /* Removes the default browser border */
+  padding: 10px 20px;        /* Adds space inside the button */
+  border-radius: 5px;        /* Rounds the corners */
+  cursor: pointer;           /* Shows a hand icon on hover */
+  position: relative;
+  top: 15%;
+  left: 20%
+}
+
+/*Change color when the mouse hovers over it */
+#resource-page:hover {
+  background-color: #45a049;
+}
+
+/* Removes default white border around the screen */
+body {
+  margin: 0;
+}
+
+/* Hides the food and drink pages when the site first loads */
+.page-hidden {
+  display: none;
+}
+
+/* Shared layout and background settings for ALL pages */
+.page {
+  width: 100vw;  /* Full viewport width */
+  height: 100vh; /* Full viewport height */
+  background-size: cover; /* Image covers whole screen bg*/
+  background-position: center; /* Image is centered on the screen*/
+  background-repeat: no-repeat;
+}
+
+/* Placeholder background for Main page */
+#main-page {
+  background-image: url("main-page.JPG");
+}
+
+/* Placeholder background for Food page */
+#food-page {
+  background-image: url("food-page.JPG");
+}
+
+/* Placeholder background for Drinks page */
+#drinks-page {
+  background-image: url("drinks-page.JPG");
+}
