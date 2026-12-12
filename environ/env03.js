@@ -10,6 +10,8 @@ let mainEntity = {
     isMoving: true,
     favoriteElement: environmentElements[1]
 };
+
+//Tells user what the image is called for spraycan when clicked
 $("#spraycan").click(function () {
 
     let message = "<p>" + environmentElements[1] + ".</p>";
@@ -19,6 +21,8 @@ $("#spraycan").click(function () {
     console.log(arrayPosition);
     console.log(currentMood);
 });
+
+//Tells user what the image is called for paint bucket when clicked
 $("#paint-bucket").click(function () {
 
     let message = "<p>" + environmentElements[2] + ".</p>";
@@ -28,6 +32,8 @@ $("#paint-bucket").click(function () {
     console.log(arrayPosition);
     console.log(currentMood);
 });
+
+//Tells user what the image is called for gas mask when clicked
 $("#gasmask").click(function () {
 
     let message = "<p>" + environmentElements[4] + ".</p>";
